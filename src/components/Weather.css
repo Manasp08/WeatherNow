@@ -1,0 +1,108 @@
+/* Weather card container */
+.weather {
+  place-self: center;
+  padding: 40px;
+  border-radius: 20px;
+  background: linear-gradient(45deg, #2f4680, #500ae4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  color: white;
+  text-align: center;
+  width: 400px; /* increased width */
+  max-width: 90%; /* responsive on small screens */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Search bar */
+.search-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: white;
+  padding: 10px 20px;
+  border-radius: 50px;
+  width: 100%;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: #333;
+  width: 100%;
+}
+
+.search-bar img {
+  background: white;
+  border-radius: 50%;
+  padding: 8px;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Weather icon */
+.weather-icon {
+  width: 120px;
+  height: 120px;
+  margin: 20px auto 0 auto; /* auto left/right margin centers the icon */
+  display: block; /* ensures margin auto works */
+}
+
+
+/* Temperature text */
+.temperature {
+  font-size: 70px; /* slightly bigger */
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Location text */
+.location {
+  font-size: 24px;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Weather data section */
+.weather-data {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+/* Individual column */
+.weather-data .col {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 10px 15px;
+  border-radius: 15px;
+  flex: 1;
+}
+
+/* Column image icon */
+.weather-data .col img {
+  width: 30px;
+  height: 30px;
+}
+
+/* Column text */
+.weather-data .col div p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.weather-data .col div span {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+}
